@@ -1,0 +1,123 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navbar */
+
+.navbar{
+    background:linear-gradient(90deg,#0f172a,#2563eb)!important;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    font-size:24px;
+    font-weight:700;
+    color:white!important;
+}
+
+.nav-link{
+    color:white!important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd54f!important;
+}
+
+/* Card */
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* Forms */
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+}
+
+/* Buttons */
+
+.btn{
+    border-radius:10px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.btn-success{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.btn-danger:hover,
+.btn-warning:hover,
+.btn-primary:hover{
+    transform:translateY(-2px);
+}
+
+/* Tables */
+
+.table{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.table-hover tbody tr:hover{
+    background:#eef4ff;
+}
+
+/* Alerts */
+
+.alert{
+    border:none;
+    border-radius:12px;
+}
+
+/* Dashboard */
+
+.dashboard-title{
+    font-size:30px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:50px;
+    text-align:center;
+    color:gray;
+    padding:20px;
+}
